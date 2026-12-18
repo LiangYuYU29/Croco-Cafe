@@ -7,17 +7,20 @@
 
 [![Download ROM](https://img.shields.io/badge/DOWNLOAD_ROM-Croco--Cafe.gbc_(4_MiB)-1B4332?style=for-the-badge)](https://github.com/LiangYuYU29/Croco-Cafe/releases/latest/download/Croco-Cafe.gbc)
 [![Releases](https://img.shields.io/badge/RELEASE-Beta_V2-8C5327?style=for-the-badge)](https://github.com/LiangYuYU29/Croco-Cafe/releases/latest)
+[![Built with Codex](https://img.shields.io/badge/BUILT_WITH-OpenAI_Codex_%C3%97_ModRetro_Chromatic-203B46?style=for-the-badge)](https://github.com/LiangYuYU29/Croco-Cafe)
 
-![Platform](https://img.shields.io/badge/Platform-Game_Boy_Color_%7C_Chromatic-2A6E54?style=flat-square)
+![Platform](https://img.shields.io/badge/Platform-ModRetro_Chromatic_(Codex_Edition)_%7C_GBC-2A6E54?style=flat-square)
 ![Format](https://img.shields.io/badge/Format-.GBC_ROM_(MBC5)-5A3E2B?style=flat-square)
-![Language](https://img.shields.io/badge/Language-简体中文-C88A36?style=flat-square)
-![Save Slots](https://img.shields.io/badge/Saves-3_Slots_(32_KiB)-1B4332?style=flat-square)
+![Language](https://img.shields.io/badge/Language-简体中文_(English_Edition_Planned)-C88A36?style=flat-square)
+![Save Slots](https://img.shields.io/badge/Saves-3_Slots_(32_KiB_FRAM)-1B4332?style=flat-square)
 
 <br />
 
-**[下载 ROM](#立即开玩)** · **[游戏特色](#游戏特色)** · **[六间咖啡馆](#六间咖啡馆巡礼)** · **[实机画面](#实机画面)** · **[按键操作](#按键操作)** · **[开店贴士](#新手开店贴士)**
+**[下载 ROM / Download](#立即开玩)** · **[游戏特色](#游戏特色)** · **[六间咖啡馆](#六间咖啡馆巡礼)** · **[实机画面](#实机画面)** · **[按键操作](#按键操作)** · **[开店贴士](#新手开店贴士)**
 
 </div>
+
+> **English Quick Overview**: **Croco Cafe** is a cozy Game Boy Color cafe management homebrew crafted with **OpenAI Codex** for the **ModRetro Chromatic: Codex Edition** (and fully compatible with original GBC, Analogue Pocket, and emulators). Play as Luna the crocodile across **7 chapters, 35 levels, 6 distinct shops, 25 upgradeable tools, 9 animal staff members, and 11 collectible chiptune vinyls**. Download `Croco-Cafe.gbc` below and flash it directly onto a Codex cartridge or open it in SameBoy / mGBA / Delta. *(Current ROM is in Simplified Chinese; an English ROM edition is in preparation.)*
 
 ---
 
