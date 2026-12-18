@@ -1,10 +1,12 @@
 # Croco Cafe -- English Player Guide
 
+**English Player Guide** | [简体中文玩家手册](PLAYER_GUIDE_ZH.md)
+
 Welcome to **Croco Cafe**, a cozy Game Boy Color cafe management game built for the **ModRetro Chromatic** and classic GBC hardware.
 
 Step into the apron of **Luna**, a young crocodile with a dream of brewing the finest cup of coffee in town. Starting from a humble wooden **Street Cart** with zero coins in your pocket, you will master handcrafted drinks, invest in 25 upgradeable tools, recruit a lively team of animal partners, decorate your home, and grow your cafe across **7 chapters, 35 levels, and 6 distinct shops**.
 
-> **Language Note:** The current public ROM (`Croco-Cafe.gbc`) displays in-game text in Simplified Chinese while an English ROM edition is in preparation. Because *Croco Cafe* relies heavily on intuitive color-coded gauges, drink icons, and consistent button layouts, this guide gives you every rule, menu layout, recipe, and shortcut you need to play from Chapter 1 all the way to the finale.
+> **Edition Note:** Both the **English Edition (`Croco-Cafe-EN.gbc`)** and **Simplified Chinese Edition (`Croco-Cafe.gbc`)** are available in the latest GitHub Release. Both 4 MiB ROMs share the exact same `32 KiB` 3-slot FRAM save format, so saves transfer seamlessly between editions.
 
 ---
 
@@ -276,25 +278,25 @@ Walk up to the wall Notice Board and press `A` to check your overall Reputation 
 
 ## 6. Playing on Hardware and Emulators
 
-*Croco Cafe* (`Croco-Cafe.gbc`) is a **Game Boy Color exclusive** (`4 MiB` ROM, `MBC5` mapper with `32 KiB` save RAM). Make sure your hardware or emulator is set to **Game Boy Color (GBC) mode** rather than original monochrome Game Boy mode.
+*Croco Cafe* (`Croco-Cafe-EN.gbc` / `Croco-Cafe.gbc`) is a **Game Boy Color exclusive** (`4 MiB` ROM, `MBC5` mapper with `32 KiB` save RAM). Make sure your hardware or emulator is set to **Game Boy Color (GBC) mode** rather than original monochrome Game Boy mode.
 
 ### Physical Hardware
 
 - **ModRetro Chromatic (Codex Edition & Standard):**
   - *Croco Cafe* is designed directly for the **ModRetro Chromatic**'s pixel-perfect IPS display and tactile controls.
-  - **Codex Edition Cartridge Flashing:** To play on a reflashable ModRetro Codex cartridge (`4 MiB` NOR Flash + `32 KiB` battery-free FRAM), download `Croco-Cafe.gbc` from the latest GitHub Release and flash it using the ModRetro cartridge flasher / official ModRetro desktop tool. Because Codex cartridges use battery-free FRAM, all 3 save slots are retained permanently without needing a coin-cell battery.
+  - **Codex Edition Cartridge Flashing:** To play on a reflashable ModRetro Codex cartridge (`4 MiB` NOR Flash + `32 KiB` battery-free FRAM), download `Croco-Cafe-EN.gbc` (or `Croco-Cafe.gbc`) from the latest GitHub Release and flash it using the ModRetro cartridge flasher / official ModRetro desktop tool. Because Codex cartridges use battery-free FRAM, all 3 save slots are retained permanently without needing a coin-cell battery.
 - **Original Game Boy Color:**
-  - Load `Croco-Cafe.gbc` onto any flash cartridge supporting `MBC5 + 32 KiB RAM` saves (such as the **EverDrive GB X-series** or **EZ-Flash Junior**).
+  - Load `Croco-Cafe-EN.gbc` onto any flash cartridge supporting `MBC5 + 32 KiB RAM` saves (such as the **EverDrive GB X-series** or **EZ-Flash Junior**).
 - **Analogue Pocket:**
-  - Play directly from a flashed physical cartridge in the cartridge slot, or load `Croco-Cafe.gbc` through an OpenFPGA Game Boy Color core (such as Spiritualized GBC or Budude2 GBC).
+  - Play directly from a flashed physical cartridge in the cartridge slot, or load `Croco-Cafe-EN.gbc` through an OpenFPGA Game Boy Color core (such as Spiritualized GBC or Budude2 GBC).
 
 ### Desktop and Mobile Emulators
 
 | Platform | Recommended Emulators | Quick Setup |
 |---|---|---|
-| **macOS / Windows / Linux** | **SameBoy** *(recommended)*, **mGBA** | Download `Croco-Cafe.gbc` and drag it directly into the emulator window. Both automatically create a standard `32 KiB` `.sav` file alongside the ROM. |
-| **iOS / iPadOS** | **Delta**, **SameBoy** | Install from the App Store, import `Croco-Cafe.gbc` from Files, and start playing. |
-| **Android** | **Pizza Boy GBC**, **RetroArch** *(SameBoy or Gambatte core)* | Point the emulator to your downloaded `Croco-Cafe.gbc` and make sure GBC color mode is enabled. |
+| **macOS / Windows / Linux** | **SameBoy** *(recommended)*, **mGBA** | Download `Croco-Cafe-EN.gbc` and drag it directly into the emulator window. Both automatically create a standard `32 KiB` `.sav` file alongside the ROM. |
+| **iOS / iPadOS** | **Delta**, **SameBoy** | Install from the App Store, import `Croco-Cafe-EN.gbc` from Files, and start playing. |
+| **Android** | **Pizza Boy GBC**, **RetroArch** *(SameBoy or Gambatte core)* | Point the emulator to your downloaded `Croco-Cafe-EN.gbc` and make sure GBC color mode is enabled. |
 
 ---
 

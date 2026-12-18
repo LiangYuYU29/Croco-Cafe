@@ -16,7 +16,7 @@
 
 <br />
 
-**[Download ROMs](#how-to-play--立即开玩)** · **[Screenshots](#screenshots--实机画面)** · **[Six Shops](#six-distinct-shops--六间咖啡馆巡礼)** · **[English Player Guide](docs/PLAYER_GUIDE_EN.md)** · **[Controls](#controls--按键操作)** · **[中文介绍](#中文简介)**
+**[Download ROMs](#how-to-play--立即开玩)** · **[Screenshots](#screenshots--实机画面)** · **[Six Shops](#six-distinct-shops--六间咖啡馆巡礼)** · **[English Guide](docs/PLAYER_GUIDE_EN.md)** · **[中文玩家手册](docs/PLAYER_GUIDE_ZH.md)** · **[Controls](#controls--按键操作)** · **[中文介绍](#中文简介)**
 
 </div>
 
@@ -147,7 +147,7 @@ Captured directly from the final **English Edition (`Croco-Cafe-EN.gbc`)** at 4x
 | **iOS / Android** | Load in **Delta** or **SameBoy** (iOS), or **Pizza Boy GBC** / **RetroArch** (Android). |
 
 > [!TIP]
-> Want the complete drink recipe table, rating math, tool polishing tips, and staff breakdown? Read the full **[English Player Guide (`docs/PLAYER_GUIDE_EN.md`)](docs/PLAYER_GUIDE_EN.md)**.
+> Want the complete drink recipe table, rating math, tool polishing tips, and staff breakdown? Read the full **[English Player Guide (`docs/PLAYER_GUIDE_EN.md`)](docs/PLAYER_GUIDE_EN.md)** or **[简体中文玩家手册 (`docs/PLAYER_GUIDE_ZH.md`)](docs/PLAYER_GUIDE_ZH.md)**.
 
 ---
 
@@ -170,6 +170,7 @@ Captured directly from the final **English Edition (`Croco-Cafe-EN.gbc`)** at 4x
 小鳄鱼 **Luna** 怀揣着「冲出世界上最好喝的一杯咖啡」的心愿，从街边木推车起步，与大熊、小栗、阿木、眼镜猫、老海龟等暖心伙伴一同经营七大章节、35 道关卡与 6 间风格迥异的咖啡馆。
 
 - **双语成品 ROM 同仓提供**：可直接下载英文版 [`Croco-Cafe-EN.gbc`](https://github.com/LiangYuYU29/Croco-Cafe/releases/latest/download/Croco-Cafe-EN.gbc) 或简体中文版 [`Croco-Cafe.gbc`](https://github.com/LiangYuYU29/Croco-Cafe/releases/latest/download/Croco-Cafe.gbc)，两版共用 `32 KiB` 三档位持久存档协议。
+- **完整游玩手册**：饮品配方表、评分与小费公式、25 件器具三阶打磨、9 位员工排班与实体掌机烧录教程详见 **[简体中文玩家手册 (`docs/PLAYER_GUIDE_ZH.md`)](docs/PLAYER_GUIDE_ZH.md)**。
 - **开店小贴士**：`1-1` 首日有不扣费的试评练习；在小家书桌右端小猪旁按 `A` 查余额，左侧本子按 `A` 再按 `SELECT` 随时查制作表；押金不足时可通过窗边绿色电话向「蛏子银行」无息借款。
 
 ---
